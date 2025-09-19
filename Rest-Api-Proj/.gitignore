@@ -4,6 +4,9 @@
 # Ignore the 'node_modules' directory
 node_modules/
 
+# Ignore package-lock.json (not needed for libraries)
+package-lock.json
+
 # Ignore the 'build' directory
 build/
 
